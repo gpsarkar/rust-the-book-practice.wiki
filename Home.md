@@ -71,3 +71,36 @@ Download win 64 bit from https://www.rust-lang.org/tools/install
 # Hello World
 
 ![image](https://user-images.githubusercontent.com/7769925/160441271-67989838-db6f-4cee-9f57-925c9e7cbd49.png)
+
+
+
+# Cargo
+
+	PS D:\personal\rust-the-book-practice\hello_world> cargo --version
+	cargo 1.59.0 (49d8809dc 2022-02-10)
+
+	PS D:\personal\rust-the-book-practice> cargo new hello_cargo
+	Created binary (application) `hello_cargo` package
+
+![image](https://user-images.githubusercontent.com/7769925/160453307-0c6399be-a655-4e6f-afce-ec0ba5036e6c.png)
+
+	PS D:\personal\rust-the-book-practice\hello_cargo> cargo build
+		Compiling hello_cargo v0.1.0 (D:\personal\rust-the-book-practice\hello_cargo)
+		 Finished dev [unoptimized + debuginfo] target(s) in 2.57s
+
+![image](https://user-images.githubusercontent.com/7769925/160456064-08896224-2700-442b-a338-e80c319211ac.png)
+
+
+	PS D:\personal\rust-the-book-practice\hello_cargo> .\target\debug\hello_cargo.exe
+	Hello, world!
+
+	PS D:\personal\rust-the-book-practice\hello_cargo> cargo run
+		Finished dev [unoptimized + debuginfo] target(s) in 0.02s
+		 Running `target\debug\hello_cargo.exe`
+	Hello, world!
+
+* cargo build
+* cargo run
+* cargo check
+
+> In Rust, packages of code are referred to as **crates**.
