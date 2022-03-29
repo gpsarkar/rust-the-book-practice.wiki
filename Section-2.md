@@ -25,6 +25,8 @@ example of mutable reference
 
 # Crates 
 
+https://crates.io/
+
 ![image](https://user-images.githubusercontent.com/7769925/160462783-82eb6681-fa59-4acd-8ba7-ef953cfc8795.png)
 
 	PS D:\personal\rust-the-book-practice\guessing_game> cargo build
