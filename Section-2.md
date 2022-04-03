@@ -51,3 +51,27 @@ https://crates.io/
 	   Compiling rand v0.8.5
 	   Compiling guessing_game v0.1.0 (D:\personal\rust-the-book-practice\guessing_game)
 		Finished dev [unoptimized + debuginfo] target(s) in 42.28s
+
+# Documentation
+
+`cargo doc --open`
+
+	PS D:\personal\rust-the-book-practice\guessing_game> cargo doc --open
+		Checking cfg-if v1.0.0
+	 Documenting cfg-if v1.0.0
+		Checking ppv-lite86 v0.2.16
+	 Documenting ppv-lite86 v0.2.16
+		Checking getrandom v0.2.6
+		Checking rand_core v0.6.3
+	 Documenting getrandom v0.2.6
+		Checking rand_chacha v0.3.1
+		Checking rand v0.8.5
+	 Documenting rand_core v0.6.3
+	 Documenting rand_chacha v0.3.1
+	 Documenting rand v0.8.5
+	 Documenting guessing_game v0.1.0 (D:\personal\rust-the-book-practice\guessing_game)
+		Finished dev [unoptimized + debuginfo] target(s) in 7.00s
+		 Opening D:\personal\rust-the-book-practice\guessing_game\target\doc\guessing_game\index.html
+	PS D:\personal\rust-the-book-practice\guessing_game>
+
+![image](https://user-images.githubusercontent.com/7769925/161422207-00d9e711-c590-4640-bfbf-3d824790007c.png)
