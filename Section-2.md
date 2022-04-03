@@ -91,3 +91,13 @@ The Ordering type is another enum and has the variants Less, Greater, and Equal.
 	}
 
 A `match` expression is made up of `arms`. An arm consists of a pattern to match against, and the code that should be run if the value given to match fits that arm’s pattern.   `like switch case? `
+
+
+
+# String to Int
+
+    let guess: u32 = guess.trim().parse().expect("Please type a number!");
+
+The colon (:) after guess tells Rust we’ll annotate the variable’s type.
+
+The parse method will only work on characters that can logically be converted into numbers and so can easily cause errors. If, for example, the string contained A👍%, there would be no way to convert that to a number. 
