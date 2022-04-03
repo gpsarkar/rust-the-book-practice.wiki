@@ -75,3 +75,19 @@ https://crates.io/
 	PS D:\personal\rust-the-book-practice\guessing_game>
 
 ![image](https://user-images.githubusercontent.com/7769925/161422207-00d9e711-c590-4640-bfbf-3d824790007c.png)
+
+
+# Matching
+
+    use std::cmp::Ordering;
+
+
+The Ordering type is another enum and has the variants Less, Greater, and Equal. These are the three outcomes that are possible when you compare two values.
+
+	match guess.cmp(&secret_number) {
+		Ordering::Less => println!("Too small!"),
+		Ordering::Greater => println!("Too big!"),
+		Ordering::Equal => println!("You win!"),
+	}
+
+A `match` expression is made up of `arms`. An arm consists of a pattern to match against, and the code that should be run if the value given to match fits that arm’s pattern.   `like switch case? `
